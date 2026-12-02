@@ -1,5 +1,18 @@
 const { app, BrowserWindow, ipcMain, session } = require('electron');
 const path = require('path');
+const fs = require('fs');
+// The public product name changed, but reuse the previous Chromium profile if present.
+// The internal app ID and localStorage key are deliberately unchanged.
+const profile = app.getPath('userData');
+if (!fs.existsSync(path.join(profile, 'Local Storage'))) {
+  for (const name of ['LL Match Logger', 'll-match-logger']) {
+    const oldProfile = path.join(app.getPath('appData'), name);
+    if (fs.existsSync(path.join(oldProfile, 'Local Storage'))) {
+      app.setPath('userData', oldProfile);
+      break;
+    }
+  }
+}
 
 let skyWindow = null;
 let skyLoadPromise = null;

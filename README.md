@@ -1,4 +1,16 @@
-# LL Match Logger v2.5
+# JH Match Logger v2.6
+
+## v2.6 changes
+- Side-by-side team lists stretch to fill the lineup panel, with larger names and shirt numbers. Small displays or unusually long lists can scroll rather than clip players.
+- Four labelled incident columns: Attacking, Defensive, General play and Production. All v2.5 incidents retained; BAD PLAY and OFFSIDE added.
+- Larger numbered camera buttons; custom camera controls retained.
+- Edit any existing log using its Edit button. Player, team, 25 fps timecode, incident, clip, cameras, EVS, rating and notes can be amended. Editing historical substitutions only corrects the log, not the current lineup.
+- Rebranded to JH Match Logger. The original internal app ID and storage key are preserved; the app attempts to reuse an existing LL Match Logger profile. Export important logs as a backup before upgrading.
+
+## Build on Windows (same workflow as v2.5)
+Upload/extract the contents of this source ZIP into your existing GitHub repository, replacing the old files. In Actions, run **Build Windows App**. Download **JH-Match-Logger-Windows** from the completed run and extract its portable EXE. Alternatively run `npm install --no-package-lock` then `npm run build:win` on Windows.
+
+## Previous release notes
 
 Gallery-focused football logger.
 
