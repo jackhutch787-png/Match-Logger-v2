@@ -1,9 +1,9 @@
 {
   "name": "ll-match-logger",
-  "version": "2.6.0",
-  "description": "JH Match Logger v2.6 - FotMob fixtures and line-ups with editable logs",
+  "version": "2.5.0",
+  "description": "LL Match Logger v2.5 - FotMob fixtures and line-ups with substitutions",
   "main": "main.js",
-  "author": "JH Match Logger",
+  "author": "LL Match Logger",
   "license": "MIT",
   "scripts": {
     "start": "electron .",
@@ -15,7 +15,7 @@
   },
   "build": {
     "appId": "com.llmatchlogger.app",
-    "productName": "JH Match Logger",
+    "productName": "LL Match Logger",
     "directories": {
       "output": "dist"
     },
@@ -36,7 +36,7 @@
       ]
     },
     "portable": {
-      "artifactName": "JH-Match-Logger-${version}-portable.exe"
+      "artifactName": "LL-Match-Logger-${version}-portable.exe"
     }
   }
 }

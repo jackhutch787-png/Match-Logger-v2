@@ -25,5 +25,5 @@ jobs:
       - name: Upload Windows app
         uses: actions/upload-artifact@v4
         with:
-          name: JH-Match-Logger-Windows
+          name: LL-Match-Logger-Windows
           path: dist/*portable.exe
